@@ -1,0 +1,90 @@
+[
+  {
+    "id": "intro-wide",
+    "position": [1.35, 1.05, 1.45],
+    "target": [0.5, 0.3, 0.5],
+    "duration": 4400,
+    "mode": "overview",
+    "description": "Wide cinematic framing above the entire city diorama."
+  },
+  {
+    "id": "overview-hero",
+    "position": [0.95, 0.75, 1.05],
+    "target": [0.54, 0.36, 0.48],
+    "duration": 2600,
+    "mode": "overview",
+    "description": "Hero command-center framing toward the core tower cluster."
+  },
+  {
+    "id": "roam-north",
+    "position": [-1.1, 0.75, 0.9],
+    "target": [0.34, 0.24, 0.45],
+    "duration": 3200,
+    "mode": "roaming",
+    "description": "Slow sweep above residential and green-edge sensors."
+  },
+  {
+    "id": "roam-east",
+    "position": [1.2, 0.68, 0.15],
+    "target": [0.72, 0.22, 0.44],
+    "duration": 3200,
+    "mode": "roaming",
+    "description": "Mobility corridor and industrial utility sweep."
+  },
+  {
+    "id": "roam-core",
+    "position": [0.48, 0.92, -1.1],
+    "target": [0.52, 0.46, 0.36],
+    "duration": 3400,
+    "mode": "roaming",
+    "description": "Command-core skyline reveal from behind."
+  },
+  {
+    "id": "focus-command-core",
+    "position": [0.7, 0.8, 0.5],
+    "target": [0.56, 0.52, 0.42],
+    "duration": 2200,
+    "mode": "focus-zone",
+    "description": "Focus on the WSN gateway tower."
+  },
+  {
+    "id": "focus-mobility",
+    "position": [1.08, 0.5, 0.8],
+    "target": [0.76, 0.18, 0.66],
+    "duration": 2200,
+    "mode": "focus-zone",
+    "description": "Focus on adaptive traffic and transit corridor."
+  },
+  {
+    "id": "focus-green-edge",
+    "position": [-1.0, 0.52, 0.72],
+    "target": [0.18, 0.22, 0.3],
+    "duration": 2200,
+    "mode": "focus-zone",
+    "description": "Focus on green-edge sensing and weather telemetry."
+  },
+  {
+    "id": "focus-civic-plaza",
+    "position": [0.0, 0.65, 1.05],
+    "target": [0.48, 0.24, 0.52],
+    "duration": 2200,
+    "mode": "focus-zone",
+    "description": "Focus on public safety and civic monitoring."
+  },
+  {
+    "id": "alarm-air-quality",
+    "position": [-0.55, 0.54, 0.96],
+    "target": [0.23, 0.28, 0.58],
+    "duration": 2400,
+    "mode": "alarm",
+    "description": "Tight focus on the active air quality alarm cluster."
+  },
+  {
+    "id": "reset-home",
+    "position": [1.0, 0.82, 1.15],
+    "target": [0.5, 0.32, 0.48],
+    "duration": 1800,
+    "mode": "reset",
+    "description": "Default home framing."
+  }
+]

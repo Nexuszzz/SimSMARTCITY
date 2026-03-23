@@ -1,0 +1,50 @@
+[
+  {
+    "id": "command-core",
+    "label": "Command Core",
+    "description": "The central operations tower and WSN gateway orchestration layer.",
+    "status": "normal",
+    "focus_camera_id": "focus-command-core",
+    "accent": "#4dd7ff"
+  },
+  {
+    "id": "residential-ring",
+    "label": "Residential Ring",
+    "description": "Compact neighborhood block with environmental monitoring overlays.",
+    "status": "alarm",
+    "focus_camera_id": "alarm-air-quality",
+    "accent": "#ff6a7f"
+  },
+  {
+    "id": "mobility-corridor",
+    "label": "Mobility Corridor",
+    "description": "Traffic intelligence, transit telemetry, and route orchestration strip.",
+    "status": "warning",
+    "focus_camera_id": "focus-mobility",
+    "accent": "#75f6c4"
+  },
+  {
+    "id": "civic-plaza",
+    "label": "Civic Plaza",
+    "description": "Public-space security and civic visibility layer.",
+    "status": "warning",
+    "focus_camera_id": "focus-civic-plaza",
+    "accent": "#7ea7ff"
+  },
+  {
+    "id": "green-edge",
+    "label": "Green Edge",
+    "description": "Weather and microclimate sensing near the landscaped district edge.",
+    "status": "normal",
+    "focus_camera_id": "focus-green-edge",
+    "accent": "#9dff9c"
+  },
+  {
+    "id": "industrial-edge",
+    "label": "Industrial Edge",
+    "description": "Utility balancing and edge-power supervision near the logistics strip.",
+    "status": "normal",
+    "focus_camera_id": "focus-mobility",
+    "accent": "#ffd46d"
+  }
+]

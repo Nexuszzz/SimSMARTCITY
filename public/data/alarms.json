@@ -1,0 +1,29 @@
+[
+  {
+    "id": "alarm-001",
+    "severity": "alarm",
+    "title": "AQI surge in residential ring",
+    "device_id": "dev-air-quality",
+    "zone": "residential-ring",
+    "timestamp": "21:40:18",
+    "description": "Particle density exceeded simulation threshold after synthetic traffic spike."
+  },
+  {
+    "id": "alarm-002",
+    "severity": "warning",
+    "title": "Traffic latency rising",
+    "device_id": "dev-traffic-ai",
+    "zone": "mobility-corridor",
+    "timestamp": "21:40:39",
+    "description": "Adaptive signal controller entering queue-balancing mode."
+  },
+  {
+    "id": "alarm-003",
+    "severity": "warning",
+    "title": "Camera analytics drift",
+    "device_id": "dev-civic-camera",
+    "zone": "civic-plaza",
+    "timestamp": "21:41:03",
+    "description": "Vision confidence dropped during low-light simulation."
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "cityName": "NeoSphere Compact Smart City",
+  "overview": {
+    "districts": 5,
+    "population_demo": 128000,
+    "active_devices": 84,
+    "online_devices": 78,
+    "warning_devices": 4,
+    "alarm_devices": 2,
+    "network_health": 96,
+    "energy_efficiency": 89,
+    "wsn_coverage": 94,
+    "command_latency_ms": 18
+  },
+  "charts": {
+    "deviceStatus": [
+      { "name": "Online", "value": 78 },
+      { "name": "Warning", "value": 4 },
+      { "name": "Alarm", "value": 2 }
+    ],
+    "sensorHealthTrend": [98, 97, 97, 96, 95, 96, 97],
+    "airQualityTrend": [54, 56, 59, 67, 72, 104, 136],
+    "gatewayConnectivity": [96, 97, 97, 96, 95, 96, 97],
+    "districtSummary": [
+      { "name": "Command Core", "value": 95 },
+      { "name": "Residential", "value": 82 },
+      { "name": "Mobility", "value": 88 },
+      { "name": "Civic Plaza", "value": 84 },
+      { "name": "Industrial Edge", "value": 90 }
+    ]
+  }
+}

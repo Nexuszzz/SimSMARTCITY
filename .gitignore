@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.ruff_cache/
+assets/
+context7/
+sketchfab-mcp-server/
+*.log
+Thumbs.db
+.DS_Store

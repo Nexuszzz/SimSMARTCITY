@@ -1,0 +1,93 @@
+[
+  {
+    "device_id": "dev-gateway-core",
+    "name": "WSN Core Gateway",
+    "type": "gateway",
+    "zone": "command-core",
+    "status": "normal",
+    "metric_summary": {
+      "connected_nodes": 48,
+      "backhaul_mbps": 184,
+      "link_quality": 97
+    },
+    "object_id": "gateway_core"
+  },
+  {
+    "device_id": "dev-air-quality",
+    "name": "Air Quality Cluster",
+    "type": "environmental-sensor",
+    "zone": "residential-ring",
+    "status": "alarm",
+    "metric_summary": {
+      "aqi": 136,
+      "pm25": 68,
+      "voc_index": 63
+    },
+    "object_id": "air_quality_node"
+  },
+  {
+    "device_id": "dev-weather",
+    "name": "Weather Mast",
+    "type": "weather-station",
+    "zone": "green-edge",
+    "status": "normal",
+    "metric_summary": {
+      "temperature_c": 24.6,
+      "humidity": 61,
+      "wind_kmh": 9
+    },
+    "object_id": "weather_station_node"
+  },
+  {
+    "device_id": "dev-traffic-ai",
+    "name": "Adaptive Traffic AI",
+    "type": "traffic-orchestrator",
+    "zone": "mobility-corridor",
+    "status": "warning",
+    "metric_summary": {
+      "queue_load": 71,
+      "cycle_time_s": 42,
+      "ped_wait_s": 18
+    },
+    "object_id": "traffic_ai_node"
+  },
+  {
+    "device_id": "dev-transit-stop",
+    "name": "Transit Telemetry Stop",
+    "type": "transit-node",
+    "zone": "mobility-corridor",
+    "status": "normal",
+    "metric_summary": {
+      "ridership_load": 67,
+      "eta_min": 3,
+      "platform_density": 43
+    },
+    "object_id": "transit_stop_node"
+  },
+  {
+    "device_id": "dev-civic-camera",
+    "name": "Civic Safety Camera",
+    "type": "camera",
+    "zone": "civic-plaza",
+    "status": "warning",
+    "metric_summary": {
+      "latency_ms": 21,
+      "stream_health": 91,
+      "confidence": 88
+    },
+    "object_id": "civic_camera_node"
+  },
+  {
+    "device_id": "dev-energy-hub",
+    "name": "Energy Load Hub",
+    "type": "power-node",
+    "zone": "industrial-edge",
+    "status": "normal",
+    "metric_summary": {
+      "load_index": 54,
+      "grid_balance": 93,
+      "battery": 81
+    },
+    "object_id": "energy_hub_node"
+  }
+]
